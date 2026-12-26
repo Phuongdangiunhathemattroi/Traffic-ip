@@ -15,3 +15,7 @@ Them rtl/traffic_ip.v va tb/tb_traffic_ip.v vao Vivado, Run Behavioral Simulatio
 
 ## Chay tren board
 Set traffic_top la top, Generate Bitstream, Program Device. SW0 = che do dem, BTN0 = reset.
+## Ket qua mo phong
+<img width="1920" height="2560" alt="tat" src="https://github.com/user-attachments/assets/cc06735d-ea1d-4153-b5bb-cf1c02ba647d" />
+https://github.com/user-attachments/assets/06234b65-75dc-467a-91d0-ab0ad1ca500f
+
